@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MAMF - Serviços de Reforma e Empreita</title>
+  
+  <!-- Link para seu CSS externo (corrigido o nome incompleto que estava "index css") -->
+  <link rel="stylesheet" href="index.css">
+  
+  <!-- Font Awesome para ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #000000;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    .servicos-section {
+      padding: 80px 20px;
+      background-color: #000000;
+      text-align: center;
+    }
+
+    .servicos-section h2 {
+      font-size: 2.8rem;
+      margin-bottom: 20px;
+      color: #ffffff;
+    }
+
+    .servicos-section .marca {
+      color: #e67e22;
+      font-weight: bold;
+    }
+
+    .subtitle {
+      font-size: 1.25rem;
+      max-width: 900px;
+      margin: 0 auto 60px;
+      color: #cccccc;
+    }
+
+    .servicos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 35px;
+      max-width: 1300px;
+      margin: 0 auto;
+    }
+
+    .servico-card {
+      background: #1a1a1a;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+      transition: all 0.35s ease;
+      padding: 35px 25px;
+      text-align: center;
+      border: 1px solid #333333;
+    }
+
+    .servico-card:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 20px 40px rgba(230, 126, 34, 0.15);
+      border-color: #e67e22;
+    }
+
+    .icone {
+      font-size: 3.5rem;
+      color: #e67e22;
+      margin-bottom: 25px;
+    }
+
+    .servico-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 18px;
+      color: #ffffff;
+    }
+
+    .servico-card p {
+      font-size: 1.05rem;
+      color: #dddddd;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #000000;
+      color: #888888;
+      text-align: center;
+      padding: 35px 20px;
+      font-size: 0.95rem;
+      border-top: 1px solid #222222;
+      margin-top: 50px;
+    }
+
+    footer a {
+      color: #e67e22;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    footer a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    footer .contato a {
+      color: #25D366; /* Verde WhatsApp */
+      font-size: 1.1rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    footer .contato a i {
+      font-size: 1.4rem;
+    }
+
+    @media (max-width: 768px) {
+      .servicos-section h2 { font-size: 2.3rem; }
+      .servico-card { padding: 30px 20px; }
+      .icone { font-size: 3rem; }
+    }
+  </style>
+</head>
+<body>
+
+<section class="servicos-section" id="servicos">
+  <h2><span class="marca">MAMF</span> – Reforma e Empreita com Qualidade</h2>
+  <p class="subtitle">
+    A <strong>MAMF</strong> é especializada em reformas residenciais, comerciais e pequenas obras. Atuamos com equipe própria, prazos cumpridos, limpeza diária e preço justo em São Paulo e região metropolitana.
+    <br><br>
+    <strong>Quer ver nossos trabalhos reais e inspirações?</strong><br>
+    <a href="https://www.instagram.com/casual_z1m?igsh=ZW41OHlobjAwc3M4" target="_blank" rel="noopener noreferrer" style="color: #ff8c42; font-weight: bold; text-decoration: underline;">
+      Acompanhe no Instagram @casual_z1m → Fotos de reformas incríveis feitas pela gente!
+    </a>
+    <br>
+    (Projetos de banheiros, cozinhas, pisos, pinturas e mais – confira antes e depois!)
+  </p>
+
+  <div class="servicos-grid">
+
+    <div class="servico-card">
+      <i class="fas fa-paint-roller icone"></i>
+      <h3>Pintura Interna e Externa</h3>
+      <p>Preparação completa, massa corrida, textura projetada, epóxi, látex, esmalte e acabamentos decorativos.</p>
+    </div>
+
+    <div class="servico-card">
+      <i class="fas fa-layer-group icone"></i>
+      <h3>Colocação de Piso e Porcelanato</h3>
+      <p>Porcelanato, cerâmica, granito, pastilhas, assentamento sobre piso existente, nivelamento e rejunte premium.</p>
+    </div>
+
+    <div class="servico-card">
+      <i class="fas fa-wrecking-ball icone"></i>
+      <h3>Demolição Controlada</h3>
+      <p>Quebra segura de paredes, pisos, azulejos e estruturas antigas + retirada e destinação correta de entulho.</p>
+    </div>
+
+    <div class="servico-card">
+      <i class="fas fa-hammer icone"></i>
+      <h3>Alvenaria, Reboco e Contrapiso</h3>
+      <p>Construção de paredes, muros, divisórias, chapisco, reboco fino/grosso e regularização de pisos.</p>
+    </div>
+
+    <div class="servico-card">
+      <i class="fas fa-hard-hat icone"></i>
+      <h3>Reforma Completa de Banheiro</h3>
+      <p>Demolição, impermeabilização, azulejo, box, bancada, nichos, instalação de louças e metais.</p>
+    </div>
+
+    <div class="servico-card">
+      <i class="fas fa-sink icone"></i>
+      <h3>Reforma de Cozinha</h3>
+      <p>Troca de piso, bancada, revestimento, pia, armários planejados ou convencionais e iluminação.</p>
+    </div>
+
+    <div class="servico-card">
+      <i class="fas fa-drafting-compass icone"></i>
+      <h3>Gesso, Drywall e Forros</h3>
+      <p>Forro de gesso, sancas, rebaixamento, paredes em drywall, nichos, prateleiras e pontos de luz embutida.</p>
+    </div>
+
+    <div class="servico-card">
+      <i class="fas fa-tools icone"></i>
+      <h3>Reforma Geral e Reparos</h3>
+      <p>Obra do zero ao acabamento, hidráulica básica, troca de portas/janelas, reparos pós-infiltração e mais.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© <script>document.write(new Date().getFullYear());</script> Direitos Reservados - <strong>MAMF</strong> Reformas e Empreita</p>
+  
+  <p class="contato">
+    <a href="https://wa.me/5521991145534?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20reforma%20com%20a%20MAMF" target="_blank" rel="noopener noreferrer">
+      <i class="fab fa-whatsapp"></i> (21) 99114-5534
+    </a>
+    <br>
+    São Paulo e região | Orçamento gratuito e rápido
+  </p>
+
+  <!-- Links adicionais -->
+  <div class="links" style="margin-top: 15px; font-size: 0.9rem;">
+    <a href="#servicos">Nossos Serviços</a> • 
+    <a href="https://www.instagram.com/casual_z1m?igsh=ZW41OHlobjAwc3M4" target="_blank">Instagram @casual_z1m</a> • 
+    <a href="https://wa.me/5521991145534?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento" target="_blank">Orçamento pelo WhatsApp</a>
+  </div>
+</footer>
+
+</body>
+</html>
